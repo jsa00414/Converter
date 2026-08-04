@@ -165,7 +165,7 @@ export function Converter() {
           htmlFor={inputId}
           className="flex cursor-pointer flex-col items-center justify-center gap-4 px-6 py-14 text-center sm:py-16"
         >
-          <span className="inline-flex h-14 w-14 items-center justify-center rounded-full bg-[var(--lime)] text-[var(--ink)] transition-transform duration-300 group-hover:scale-105">
+          <span className="inline-flex h-14 w-14 items-center justify-center bg-[var(--lime)] text-[var(--ink)] transition-transform duration-300">
             <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden>
               <path
                 d="M12 16V4m0 0l-4 4m4-4l4 4M4 16.5V18a2 2 0 002 2h12a2 2 0 002-2v-1.5"

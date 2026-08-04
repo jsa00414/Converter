@@ -69,10 +69,6 @@ export function outputExtFor(targetFormat: string): string {
   return targetFormat;
 }
 
-export async function readOutputAsBuffer(outputPath: string): Promise<Buffer> {
-  return readFile(outputPath);
-}
-
 export function stemFromFilename(filename: string): string {
   return path.parse(filename).name;
 }

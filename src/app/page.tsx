@@ -37,7 +37,7 @@ export default function Home() {
               Any file. Any format.
             </h1>
             <p className="animate-rise-delay mt-3 max-w-lg text-base leading-relaxed text-[rgba(242,247,243,0.72)] sm:text-lg">
-              Drop a file, choose where it should go, download the result — fast local conversion for images, audio, and video.
+              Drop a file, choose where it should go, download the result — images, audio, and video converted in one place.
             </p>
 
             <div className="animate-rise-delay-2 mt-10">
